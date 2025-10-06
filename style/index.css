@@ -1,0 +1,47 @@
+body{
+    background-color: rgb(151, 184, 255);
+    text-align: center;
+    margin-top: 150px;
+    display: grid;
+    justify-items: center;
+
+}
+p{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    margin: 50;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+#output{
+    margin-top: 20px;
+    font-size: 20px;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 1rem;
+    background-color: rgb(93, 255, 130);
+}
+#input{
+    border-radius: 1rem;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    margin: 1rem;
+}
+#button{
+    border-radius: 1rem;
+    padding: 10px;
+    font-size: 15px;
+    text-align: center;
+    margin: rem;
+    cursor: pointer;
+    background-color: rgb(255, 93, 112);
+    color: white;
+
+
+}
+
+#button:hover{
+    background-color: rgb(255, 32, 128);
+}
